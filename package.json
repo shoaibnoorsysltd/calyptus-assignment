@@ -1,0 +1,17 @@
+{
+  "name": "invoice-reconciliation",
+  "version": "1.0.0",
+  "description": "Matches bank payments to invoices and produces a reconciliation report",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
